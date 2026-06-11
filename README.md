@@ -21,6 +21,13 @@
 
 <br>
 
+### Production Architecture
+<p align="center">
+  <img src="visuals/SME CREDIT ASSESSMENT PIPELINE-PRODUCTION ARCHITECTURE.png" width="700" alt="Production Architecture"/>
+</p>
+
+<br>
+
 ## Table of Contents
 
 - [Problem Statement](#problem-statement)
@@ -173,11 +180,6 @@ Disparate Impact Ratio (DIR) computed across gender, region, and age group. Pipe
 ### Class Imbalance (Before/After SMOTE)
 <p align="center">
   <img src="visuals/class_imbalance.png" width="500" alt="Class Imbalance"/>
-</p>
-
-### Production Architecture
-<p align="center">
-  <img src="visuals/SME CREDIT ASSESSMENT PIPELINE-PRODUCTION ARCHITECTURE.png" width="700" alt="Production Architecture"/>
 </p>
 
 <br>
